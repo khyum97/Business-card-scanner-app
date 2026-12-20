@@ -18,6 +18,7 @@
 
 ## 목차
 
+- [예시 화면](#예시-화면)
 - [주요 기능](#주요-기능)
 - [차별화 기능 (v1.0.8 ~ v1.2.0)](#차별화-기능-v108--v120)
 - [개인정보 보호 및 권한 설계](#개인정보-보호-및-권한-설계)
@@ -27,6 +28,22 @@
 - [프로젝트 구조](#프로젝트-구조)
 - [테스트](#테스트)
 - [라이선스 및 서드파티 고지](#라이선스-및-서드파티-고지)
+
+---
+
+## 예시 화면
+
+<sub>*아래 화면은 실제 개인 정보가 아닌 가상 데이터로 촬영한 `v1.2.0` 예시 화면입니다.*</sub>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-library.png" width="180" alt="명함첩 목록" /><br /><sub><b>명함첩 목록</b><br />태그 · 로고색 점 · 원탭 전화</sub></td>
+    <td align="center"><img src="docs/screenshots/04-color-filter.png" width="180" alt="로고색 필터" /><br /><sub><b>로고색 · 위치 필터</b><br />색상 계열 &amp; 영역 검색</sub></td>
+    <td align="center"><img src="docs/screenshots/02-detail.png" width="180" alt="명함 상세" /><br /><sub><b>명함 상세</b><br />한/영 병기 · 태그 · 색상 배지</sub></td>
+    <td align="center"><img src="docs/screenshots/03-my-card.png" width="180" alt="내 명함 QR" /><br /><sub><b>내 명함 QR</b><br />공개 범위 프리셋 (전시회용)</sub></td>
+    <td align="center"><img src="docs/screenshots/05-settings.png" width="180" alt="설정" /><br /><sub><b>설정</b><br />AI 보조 · 태그 관리 · 백업</sub></td>
+  </tr>
+</table>
 
 ---
 
