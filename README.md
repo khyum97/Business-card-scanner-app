@@ -206,9 +206,12 @@ app/src/main/java/kr/co/cardfolio/
 
 ## 라이선스 및 서드파티 고지
 
-이 프로젝트의 자체 소스 코드는 **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)** 라이선스로 배포됩니다.
+이 프로젝트의 자체 소스 코드는 **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)** 와 **[Section 7 추가 예외 조항 (`LICENSE-EXCEPTION.md`)](LICENSE-EXCEPTION.md)** 으로 배포됩니다.
 
-- 본 소프트웨어의 소스코드를 수정하거나 네트워크 서비스 형태로 제공하는 경우, AGPL-3.0 조건에 따라 수정된 소스 코드를 동일한 라이선스로 공개해야 합니다.
+- `LICENSE` 원문은 수정하지 않았습니다.
+- **비공개 수정 · 서비스 방지**: 본 앱의 소스코드를 수정해 배포하거나 네트워크 서비스 형태로 제공하는 경우, AGPL-3.0 조건에 따라 수정된 소스 코드를 동일한 라이선스로 공개해야 합니다.
+- **Google ML Kit 결합 예외 (Section 7)**: [`LICENSE-EXCEPTION.md`](LICENSE-EXCEPTION.md)를 통해 독점 바이너리 SDK인 Google ML Kit 및 Google Play Services, Android 플랫폼 런타임과의 결합·빌드·APK/AAB 배포를 명시적으로 허용합니다.
+- **외부 기여 안내**: 별도 명시가 없는 한 본 저장소에 제출된 기여(PR 등)도 `AGPL-3.0 + LICENSE-EXCEPTION.md` 조건으로 라이선스됩니다.
 - 본 앱은 다음 서드파티 구성 요소를 의존성으로 사용합니다(각 구성 요소는 자체 라이선스 조건을 따릅니다):
 
 | 구성 요소 | 라이선스 |
@@ -218,6 +221,6 @@ app/src/main/java/kr/co/cardfolio/
 | ZXing Core (`com.google.zxing:core:3.5.4`) | Apache License 2.0 |
 | ONNX Runtime Android (`1.32.0`) | MIT License |
 | `multilingual-e5-small` *(선택적 로컬 에셋, 저장소 미포함)* | MIT License |
-| Google ML Kit Text Recognition Korean (`16.0.1`) | Google ML Kit / Play Services 약관 *(독점 바이너리 SDK)* |
+| Google ML Kit Text Recognition Korean (`16.0.1`) | Google ML Kit / Play Services 약관 *(Section 7 예외 대상)* |
 
-> **참고**: Google ML Kit SDK(`com.google.mlkit:text-recognition-korean`)는 독점 배포 라이브러리로, 본 저장소 소스 코드의 AGPL-3.0 라이선스 범위에 포함되지 않으며 빌드 시 Gradle 저장소에서 별도로 내려받습니다.
+> **참고**: Google ML Kit SDK(`com.google.mlkit:text-recognition-korean`)와 Google Play Services는 독점 배포 라이브러리로 AGPL-3.0 적용 대상이 아니며, 본 저장소는 [`LICENSE-EXCEPTION.md`](LICENSE-EXCEPTION.md)의 Section 7 추가 허가를 통해 결합·재배포 충돌을 해소합니다.
