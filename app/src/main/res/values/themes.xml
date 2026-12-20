@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">명함첩</string>
+    <color name="brand">#006958</color>
+    <style name="Theme.Cardfolio" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/brand</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F7F8F5</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
