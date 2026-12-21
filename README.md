@@ -108,8 +108,11 @@
 
 ## APK 설치 안내
 
-1. 전달받은 `명함첩.zip` 압축을 풀어 `명함첩.apk` 파일을 꺼냅니다.
-2. Android 8.0 이상(`arm64-v8a` / `x86_64`) 기기에서 `명함첩.apk`를 탭합니다.
+- **설치 안내 페이지 (QR 코드 포함)**: <https://khyum97.github.io/Business-card-scanner-app/> *(GitHub Pages 활성화 시)*
+- **최신 APK 직접 다운로드 (고정 주소)**: <https://github.com/khyum97/Business-card-scanner-app/releases/latest/download/Cardfolio.apk>
+
+1. 위 링크에서 `Cardfolio.apk`를 내려받습니다(Android 8.0 이상, `arm64-v8a` / `x86_64`, 약 191 MB).
+2. 다운로드 알림 또는 **내 파일 → 다운로드**에서 `Cardfolio.apk`를 탭합니다.
 3. 안내에 따라 **출처를 알 수 없는 앱 설치 허용**을 켠 뒤 설치합니다.
    - 기존에 다른 서명 키로 빌드한 앱이 설치되어 있다면 기존 앱 삭제 후 설치해야 합니다(삭제 전 필요하면 `.cfbak` 백업을 권장합니다).
 
